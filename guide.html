@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2ffb2">
+  <meta name="description" content="MXiPOS 操作说明：完成设备、菜单、桌码设置并开始日常经营。">
+  <title>操作说明｜MXiPOS 越南</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2228%22 fill=%22%23ff6846%22/><path d=%22M22 70V31h13l15 22 15-22h13v39H64V50L50 71 36 50v20z%22 fill=%22white%22/></svg>">
+  <script src="assets/js/lang-init.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/translations.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="guide">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至主要内容</a>
+
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="MXiPOS 首页">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-word">MXiPOS</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主要导航" data-nav>
+        <a href="index.html" data-i18n="nav.home">首页</a>
+        <a href="index.html#products" data-route="home" data-i18n="nav.products">产品与服务</a>
+        <a href="index.html#hardware" data-route="home" data-i18n="nav.hardware">硬件</a>
+        <a href="index.html#solutions" data-route="home" data-i18n="nav.solutions">解决方案</a>
+        <a href="downloads.html" data-route="downloads" data-i18n="nav.downloads">软件下载</a>
+        <a href="contact.html" data-route="contact" data-i18n="nav.contact">联系我们</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switcher" data-language-switcher>
+          <button class="language-button" type="button" aria-expanded="false" aria-controls="language-menu" data-language-button>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+            <span data-current-language>中文</span>
+            <svg class="chevron" aria-hidden="true" viewBox="0 0 12 8" width="10" height="7"><path d="m1 1 5 5 5-5"></path></svg>
+          </button>
+          <div class="language-menu" id="language-menu" role="menu" data-language-menu>
+            <button type="button" role="menuitem" data-lang="zh"><span>中文</span><small>ZH</small></button>
+            <button type="button" role="menuitem" data-lang="en"><span>English</span><small>EN</small></button>
+            <button type="button" role="menuitem" data-lang="vi"><span>Tiếng Việt</span><small>VI</small></button>
+            <button type="button" role="menuitem" data-lang="ko"><span>한국어</span><small>KO</small></button>
+            <button type="button" role="menuitem" data-lang="ja"><span>日本語</span><small>JA</small></button>
+            <button type="button" role="menuitem" data-lang="th"><span>ภาษาไทย</span><small>TH</small></button>
+          </div>
+        </div>
+        <a class="button button--header" href="contact.html" data-route="contact" data-i18n="nav.consult">预约演示</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--guide">
+      <div class="page-hero__inner guide-hero-inner">
+        <div>
+          <p class="kicker" data-i18n="guide.kicker">MXiPOS 使用指南</p>
+          <h1 data-i18n="guide.title">第一次开台，从这三步开始</h1>
+          <p data-i18n="guide.desc">这份指南用最短路径带门店完成上线准备。当前展示视频与基础说明，更多操作资料会持续补充。</p>
+        </div>
+        <nav class="guide-quick-nav" aria-label="Guide sections">
+          <a href="#guide-start"><span>01</span><strong data-i18n="guide.start">上线前准备</strong></a>
+          <a href="#guide-setup"><span>02</span><strong data-i18n="guide.setup">完成门店设置</strong></a>
+          <a href="#guide-daily"><span>03</span><strong data-i18n="guide.daily">日常经营</strong></a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="guide-shell section">
+      <aside class="guide-sidebar">
+        <p data-i18n="guide.jumpTitle">本页内容</p>
+        <nav aria-label="Page sections">
+          <a href="#guide-start" data-i18n="guide.start">上线前准备</a>
+          <a href="#guide-setup" data-i18n="guide.setup">完成门店设置</a>
+          <a href="#guide-daily" data-i18n="guide.daily">日常经营</a>
+          <a href="#guide-video" data-i18n="guide.video">演示视频</a>
+          <a href="#guide-resources" data-i18n="guide.resources">资料下载</a>
+        </nav>
+        <div class="guide-help-card">
+          <span aria-hidden="true">?</span>
+          <p data-i18n="guide.help">没有找到需要的内容？</p>
+          <a href="contact.html" data-route="contact" data-i18n="nav.contact">联系我们</a>
+        </div>
+      </aside>
+
+      <div class="guide-content">
+        <section class="guide-chapter" id="guide-start" aria-labelledby="guide-start-title">
+          <div class="guide-chapter__heading">
+            <span class="guide-step-number" aria-hidden="true">01</span>
+            <div>
+              <h2 id="guide-start-title" data-i18n="guide.startTitle">先把三件基础信息准备好</h2>
+              <p data-i18n="guide.startDesc">开始配置前，确认下面这些内容，后续设置会顺畅很多。</p>
+            </div>
+          </div>
+          <div class="guide-checklist">
+            <article>
+              <span class="guide-check-icon guide-check-icon--sky" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M6 16a10 10 0 0 1 20 0M9 21a7 7 0 0 1 14 0M13 26a3 3 0 0 1 6 0"></path></svg>
+              </span>
+              <h3 data-i18n="guide.start1Title">稳定的网络</h3>
+              <p data-i18n="guide.start1Text">收银、后厨与移动点单设备尽量连接同一个稳定网络。</p>
+            </article>
+            <article>
+              <span class="guide-check-icon guide-check-icon--lime" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M7 5h18v22H7zM11 10h10M11 15h10M11 20h6"></path></svg>
+              </span>
+              <h3 data-i18n="guide.start2Title">完整菜单内容</h3>
+              <p data-i18n="guide.start2Text">准备菜品名称、价格、图片、口味与可选加料，便于建立六语菜单。</p>
+            </article>
+            <article>
+              <span class="guide-check-icon guide-check-icon--coral" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M5 8h22v17H5zM5 13h22M10 20h5"></path><path d="M11 8V5h10v3"></path></svg>
+              </span>
+              <h3 data-i18n="guide.start3Title">明确设备摆放</h3>
+              <p data-i18n="guide.start3Text">先确认收银台、后厨打印和桌边二维码的摆放位置。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="guide-chapter" id="guide-setup" aria-labelledby="guide-setup-title">
+          <div class="guide-chapter__heading">
+            <span class="guide-step-number" aria-hidden="true">02</span>
+            <div>
+              <h2 id="guide-setup-title" data-i18n="guide.setupTitle">完成设备、菜单与桌码设置</h2>
+              <p data-i18n="guide.setupDesc">按门店实际布局逐项完成，不需要一次配置所有高级功能。</p>
+            </div>
+          </div>
+          <div class="guide-setup-grid">
+            <article>
+              <span class="guide-setup-label">A</span>
+              <div class="guide-setup-art guide-setup-art--device" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <h3 data-i18n="guide.setup1Title">连接设备</h3>
+              <p data-i18n="guide.setup1Text">为收银机接入网络，并确认票据打印机与钱箱可以正常联动。</p>
+            </article>
+            <article>
+              <span class="guide-setup-label">B</span>
+              <div class="guide-setup-art guide-setup-art--menu" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <h3 data-i18n="guide.setup2Title">建立菜单</h3>
+              <p data-i18n="guide.setup2Text">录入菜品与价格，补充图片、配料和口味信息，再检查各语言显示。</p>
+            </article>
+            <article>
+              <span class="guide-setup-label">C</span>
+              <div class="guide-setup-art guide-setup-art--qr" aria-hidden="true">
+                <svg viewBox="0 0 80 80"><path d="M8 8h24v24H8zM13 13h14v14H13zM48 8h24v24H48zM53 13h14v14H53zM8 48h24v24H8zM13 53h14v14H13zM48 48h9v9h-9zM60 48h12v9H60zM48 60h6v12h-6zM58 60h14v12H58z"></path></svg>
+              </div>
+              <h3 data-i18n="guide.setup3Title">生成桌码</h3>
+              <p data-i18n="guide.setup3Text">按桌位生成点单二维码，测试扫码、下单与后厨接单的完整流程。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="guide-chapter" id="guide-daily" aria-labelledby="guide-daily-title">
+          <div class="guide-chapter__heading">
+            <span class="guide-step-number" aria-hidden="true">03</span>
+            <div>
+              <h2 id="guide-daily-title" data-i18n="guide.dailyTitle">把扫码、出餐、结算串起来</h2>
+              <p data-i18n="guide.dailyDesc">正式营业时，员工只需要沿着一条清楚的操作路径完成服务。</p>
+            </div>
+          </div>
+          <ol class="guide-daily-flow">
+            <li><span>01</span><p data-i18n="guide.daily1">顾客扫码选择语言并点单</p></li>
+            <li><span>02</span><p data-i18n="guide.daily2">后厨查看订单并确认出餐</p></li>
+            <li><span>03</span><p data-i18n="guide.daily3">收银台完成支付与票据打印</p></li>
+            <li><span>04</span><p data-i18n="guide.daily4">通过会员与营销功能沉淀复购</p></li>
+          </ol>
+        </section>
+
+        <section class="guide-video-block" id="guide-video" aria-labelledby="guide-video-title">
+          <div class="guide-video-copy">
+            <p class="kicker" data-i18n="guide.video">演示视频</p>
+            <h2 id="guide-video-title" data-i18n="guide.videoTitle">看看顾客如何切换六种语言</h2>
+            <p data-i18n="guide.videoDesc">演示视频展示扫码进入菜品详情、查看配料与切换语言的实际操作。</p>
+          </div>
+          <div class="guide-phone-wrap">
+            <div class="phone phone--compact">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <video class="demo-video" preload="metadata" poster="assets/images/menu-demo-poster.jpg" playsinline data-demo-video>
+                  <source src="assets/video/mxipos-menu-demo.mp4" type="video/mp4">
+                </video>
+                <button class="video-cover" type="button" data-video-cover>
+                  <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 9 6-9 6z"></path></svg></span>
+                  <span data-i18n="guide.video">演示视频</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="guide-chapter guide-resources" id="guide-resources" aria-labelledby="guide-resources-title">
+          <div class="guide-chapter__heading">
+            <div>
+              <p class="kicker" data-i18n="guide.resources">资料下载</p>
+              <h2 id="guide-resources-title" data-i18n="guide.resourceTitle">更多操作手册正在整理</h2>
+              <p data-i18n="guide.resourceDesc">以下资料位已预留，后续可以继续添加图片、PDF 或视频，不需要调整页面结构。</p>
+            </div>
+          </div>
+          <div class="resource-grid">
+            <article><span>01</span><i aria-hidden="true"></i><h3 data-i18n="guide.r1">桌码生成与张贴</h3><small data-i18n="common.comingSoon">内容整理中</small></article>
+            <article><span>02</span><i aria-hidden="true"></i><h3 data-i18n="guide.r2">打印机配对说明</h3><small data-i18n="common.comingSoon">内容整理中</small></article>
+            <article><span>03</span><i aria-hidden="true"></i><h3 data-i18n="guide.r3">支付与开票设置</h3><small data-i18n="common.comingSoon">内容整理中</small></article>
+            <article><span>04</span><i aria-hidden="true"></i><h3 data-i18n="guide.r4">会员与营销入门</h3><small data-i18n="common.comingSoon">内容整理中</small></article>
+          </div>
+        </section>
+
+        <section class="guide-help-banner">
+          <div>
+            <p data-i18n="guide.help">没有找到需要的内容？</p>
+            <h2 data-i18n="contact.directTitle">直接联系 MXiPOS</h2>
+          </div>
+          <a class="button button--dark" href="contact.html" data-route="contact" data-i18n="nav.contact">联系我们</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="index.html">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-word">MXiPOS</span>
+        </a>
+        <p data-i18n="footer.tagline">让餐厅经营更清楚、更轻松。</p>
+        <p class="footer-legal">CÔNG TY TNHH CÔNG NGHỆ MXIPOS VIỆT NAM</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h3 data-i18n="footer.navigation">页面导航</h3>
+          <a href="index.html" data-i18n="nav.home">首页</a>
+          <a href="index.html#products" data-route="home" data-i18n="nav.products">产品与服务</a>
+          <a href="index.html#solutions" data-route="home" data-i18n="nav.solutions">解决方案</a>
+          <a href="downloads.html" data-route="downloads" data-i18n="nav.downloads">软件下载</a>
+          <a href="guide.html" data-route="guide" data-i18n="nav.guide">操作说明</a>
+          <a href="contact.html" data-route="contact" data-i18n="footer.contact">商务咨询</a>
+        </div>
+        <div class="footer-contact">
+          <h3 data-i18n="footer.company">公司信息</h3>
+          <p><span data-i18n="footer.addressLabel">公司地址</span><br>Toà A1, Sunshine Sky City, Số 23 Phú Thuận, Phường Tân Mỹ, Quận 7, TP. Hồ Chí Minh, Việt Nam</p>
+          <p><span data-i18n="footer.emailLabel">电子邮箱</span><br><a href="mailto:mxipos6868@gmail.com">mxipos6868@gmail.com</a></p>
+          <p><span data-i18n="footer.phoneLabel">Zalo 官方客服</span><br><a href="https://zalo.me/84392016006" target="_blank" rel="noopener">+84 039 201 6006</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> MXiPOS</span>
+      <span data-i18n="footer.rights">版权所有</span>
+    </div>
+  </footer>
+</body>
+</html>

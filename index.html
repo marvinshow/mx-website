@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2ffb2">
+  <meta name="description" content="MXiPOS 为越南餐饮门店提供六语扫码点单、POS 收银、厨房显示、会员管理与硬件方案。">
+  <title>MXiPOS｜越南餐厅点单与收银系统</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2228%22 fill=%22%23ff6846%22/><path d=%22M22 70V31h13l15 22 15-22h13v39H64V50L50 71 36 50v20z%22 fill=%22white%22/></svg>">
+  <script src="assets/js/lang-init.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/translations.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至主要内容</a>
+
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="MXiPOS 首页">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-word">MXiPOS</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主要导航" data-nav>
+        <a href="index.html" class="is-active" aria-current="location" data-nav-section="home" data-i18n="nav.home">首页</a>
+        <a href="#products" data-nav-section="products" data-i18n="nav.products">产品与服务</a>
+        <a href="#hardware" data-nav-section="hardware" data-i18n="nav.hardware">硬件</a>
+        <a href="#solutions" data-nav-section="solutions" data-i18n="nav.solutions">解决方案</a>
+        <a href="downloads.html" data-route="downloads" data-i18n="nav.downloads">软件下载</a>
+        <a href="contact.html" data-route="contact" data-i18n="nav.contact">联系我们</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-switcher" data-language-switcher>
+          <button class="language-button" type="button" aria-expanded="false" aria-controls="language-menu" data-language-button>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+            <span data-current-language>中文</span>
+            <svg class="chevron" aria-hidden="true" viewBox="0 0 12 8" width="10" height="7">
+              <path d="m1 1 5 5 5-5"></path>
+            </svg>
+          </button>
+          <div class="language-menu" id="language-menu" role="menu" data-language-menu>
+            <button type="button" role="menuitem" data-lang="zh"><span>中文</span><small>ZH</small></button>
+            <button type="button" role="menuitem" data-lang="en"><span>English</span><small>EN</small></button>
+            <button type="button" role="menuitem" data-lang="vi"><span>Tiếng Việt</span><small>VI</small></button>
+            <button type="button" role="menuitem" data-lang="ko"><span>한국어</span><small>KO</small></button>
+            <button type="button" role="menuitem" data-lang="ja"><span>日本語</span><small>JA</small></button>
+            <button type="button" role="menuitem" data-lang="th"><span>ภาษาไทย</span><small>TH</small></button>
+          </div>
+        </div>
+        <a class="button button--header" href="contact.html" data-route="contact" data-i18n="nav.consult">预约演示</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-sun" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker" data-i18n="hero.kicker">为越南餐厅打造的一站式经营系统</p>
+          <h1 id="hero-title">
+            <span data-i18n="hero.title1">少一点忙乱，</span>
+            <span data-i18n="hero.title2">多一点好生意。</span>
+          </h1>
+          <p class="hero-description" data-i18n="hero.desc">从扫码点单、收银支付，到会员复购与自营外卖，MXiPOS 把每天的经营连成一套清楚的流程。</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="contact.html" data-route="contact" data-i18n="hero.ctaPrimary">预约产品演示</a>
+            <a class="button button--text" href="#products" data-i18n="hero.ctaSecondary">查看产品与服务</a>
+          </div>
+          <ul class="hero-proof" aria-label="产品亮点">
+            <li><span class="proof-dot proof-dot--coral"></span><span data-i18n="hero.tag1">6 国语言菜单</span></li>
+            <li><span class="proof-dot proof-dot--blue"></span><span data-i18n="hero.tag2">8 项核心能力</span></li>
+            <li><span class="proof-dot proof-dot--ink"></span><span data-i18n="hero.tag3">堂食外卖一套系统</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="MXiPOS 菜品与设备展示">
+          <div class="hero-photo-frame">
+            <img src="assets/images/menu-hero.webp" alt="淮南牛肉汤" width="1600" height="1223">
+          </div>
+          <img class="hero-device" src="assets/images/pos-dual-main.webp" alt="MXiPOS 双屏收银机" width="1800" height="1800">
+
+          <div class="language-card">
+            <span class="mini-icon mini-icon--blue">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h10M9 3v2c0 5-2.3 8.5-5 10M6 10c1.1 2.3 3.1 4.1 6 5M14 20l3.1-8h.8l3.1 8M15.2 17h4.6"></path></svg>
+            </span>
+            <div>
+              <strong data-i18n="hero.languageCardTitle">顾客看得懂，点得快</strong>
+              <p data-i18n="hero.languageCardBody">中、英、越、韩、日、泰自由切换</p>
+              <div class="language-chips" aria-hidden="true">
+                <span>中文</span><span>EN</span><span>VI</span><span>한국</span><span>日本</span><span>ไทย</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="receipt-card" aria-hidden="true">
+            <span class="receipt-card__notch"></span>
+            <p class="receipt-card__label" data-i18n="hero.receiptLabel">今日经营</p>
+            <strong data-i18n="hero.receiptTitle">一桌一码，一单到底</strong>
+            <p data-i18n="hero.receiptBody">点单、出餐、收银、复购，都在同一套系统里完成。</p>
+            <div class="receipt-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom-note" aria-hidden="true">
+        <span>ORDER</span><i></i><span>KITCHEN</span><i></i><span>PAYMENT</span><i></i><span>GROW</span>
+      </div>
+    </section>
+
+    <section class="product-services section" id="products" aria-labelledby="products-title">
+      <div class="product-services__head">
+        <div>
+          <p class="kicker" data-i18n="products.eyebrow">产品与服务</p>
+          <h2 id="products-title" data-i18n="products.title">不止收银，一套系统覆盖前厅、后厨和老板端</h2>
+          <p class="section-heading__intro" data-i18n="products.desc">从顾客扫码点单到老板查看经营数据，每一项服务都围绕门店的真实工作设计，软件、设备和上线支持可以一起交付。</p>
+        </div>
+        <div class="product-stats" aria-label="MXiPOS global reference data">
+          <div><strong>200K+</strong><span data-i18n="products.proof1">全球商家</span></div>
+          <div><strong>10+</strong><span data-i18n="products.proof2">服务市场</span></div>
+          <div><strong>5M+</strong><span data-i18n="products.proof3">每日订单</span></div>
+          <small data-i18n="products.proofNote">MXiPOS 全球公开数据</small>
+        </div>
+      </div>
+
+      <div class="service-matrix">
+        <article class="service-card service-card--qr">
+          <div class="service-card__top">
+            <span class="service-card__tag" data-i18n="products.qrTag">六语菜单 · 核心优势</span>
+            <span class="service-card__icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 8h10v10H4zM6 10h6v6H6zM20 5h8v8h-8zM22 7h4v4h-4zM4 22h8v7H4zM18 18h4v4h-4zM24 18h5v3h-5zM18 24h3v5h-3zM24 24h5v5h-5z"></path></svg>
+            </span>
+          </div>
+          <h3 data-i18n="products.qrTitle">扫码点单与六语菜单</h3>
+          <p data-i18n="products.qrText">顾客扫桌边二维码，就能用熟悉的语言浏览完整菜单、图片与价格，减少沟通成本，也减少服务员重复解释。</p>
+          <ul>
+            <li data-i18n="products.qr1">中、英、越、韩、日、泰即时切换</li>
+            <li data-i18n="products.qr2">菜单、沽清、价格与加料实时更新</li>
+            <li data-i18n="products.qr3">加菜、催菜和支付直接进入门店流程</li>
+          </ul>
+          <div class="service-language-strip" aria-hidden="true"><span>中文</span><span>EN</span><span>VI</span><span>한국</span><span>日本</span><span>ไทย</span></div>
+        </article>
+
+        <article class="service-card service-card--pos">
+          <div class="service-card__top">
+            <span class="service-card__tag">POS</span>
+            <span class="service-card__icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="17" rx="3"></rect><path d="M11 27h10M16 23v4M8 11h16M8 15h7"></path></svg>
+            </span>
+          </div>
+          <h3 data-i18n="products.posTitle">POS 收银系统</h3>
+          <p data-i18n="products.posText">把点单、结账、拆单、挂单和打印收进一个收银台，网络中断时也能继续完成当班营业。</p>
+          <ul>
+            <li data-i18n="products.pos1">堂食、外带、外卖统一收银</li>
+            <li data-i18n="products.pos2">折扣、会员价与支付一屏完成</li>
+            <li data-i18n="products.pos3">多门店数据同步到云端</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--mobile">
+          <div class="service-card__top">
+            <span class="service-card__tag">MxiPAD · MxiWaiter</span>
+            <span class="service-card__icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><rect x="8" y="3" width="16" height="26" rx="3"></rect><path d="M12 8h8M12 13h8M12 18h4"></path><circle cx="21" cy="23" r="1"></circle></svg>
+            </span>
+          </div>
+          <h3 data-i18n="products.mobileTitle">平板与手机点单</h3>
+          <p data-i18n="products.mobileText">服务员在桌边使用平板或手机开台、点菜、加菜和结账，订单即时同步到后厨。</p>
+          <ul>
+            <li data-i18n="products.mobile1">开台、并台、转台与拆单</li>
+            <li data-i18n="products.mobile2">菜品实时发送到厨房</li>
+            <li data-i18n="products.mobile3">识别会员并提供推荐</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--kds">
+          <div class="service-card__top">
+            <span class="service-card__tag">MxiKDS</span>
+            <span class="service-card__icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 12h22v15H5zM8 12V7a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3v5M17 7a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3v5M5 18h22M10 18v3M22 18v3"></path></svg>
+            </span>
+          </div>
+          <h3 data-i18n="products.kdsTitle">厨房显示系统</h3>
+          <p data-i18n="products.kdsText">订单自动进入对应档口，后厨按状态跟进制作，减少漏单、错单和来回喊单。</p>
+          <ul>
+            <li data-i18n="products.kds1">自动分单到不同档口</li>
+            <li data-i18n="products.kds2">制作计时与超时提醒</li>
+            <li data-i18n="products.kds3">菜品沽清实时同步</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--boss">
+          <div class="service-card__top">
+            <span class="service-card__tag">MxiBoss</span>
+            <span class="service-card__icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 26V14M12 26V8M20 26V17M28 26V4M2 26h28"></path></svg>
+            </span>
+          </div>
+          <h3 data-i18n="products.bossTitle">老板移动管理</h3>
+          <p data-i18n="products.bossText">老板不在店里，也能用手机查看营收、订单、商品、会员、库存和多门店经营情况。</p>
+          <ul>
+            <li data-i18n="products.boss1">实时营业与订单数据</li>
+            <li data-i18n="products.boss2">会员、库存与商品表现</li>
+            <li data-i18n="products.boss3">多门店统一查看</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--growth">
+          <div class="service-card__top">
+            <span class="service-card__tag" data-i18n="products.growthTag">本地化服务</span>
+            <span class="service-card__icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 9h24v18H4zM8 9V5h16v4M8 15h16M12 20h3"></path><circle cx="24" cy="22" r="4"></circle><path d="m22 22 1.5 1.5L26 20.5"></path></svg>
+            </span>
+          </div>
+          <h3 data-i18n="products.growthTitle">支付、开票、会员与外卖</h3>
+          <p data-i18n="products.growthText">围绕越南门店的实际经营，把 VietQR、国际银行卡、电子发票、会员积分与外卖接单连接到同一套系统中。</p>
+          <ul>
+            <li data-i18n="products.growth1">VietQR 与主流银行卡受理</li>
+            <li data-i18n="products.growth2">订单联动电子发票流程</li>
+            <li data-i18n="products.growth3">会员、储值、优惠券与营销</li>
+            <li data-i18n="products.growth4">自营外卖与平台订单集中处理</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="service-support">
+        <div>
+          <p class="kicker" data-i18n="products.supportKicker">从购买到上线</p>
+          <h3 data-i18n="products.supportTitle">软件交付之后，还有一套可执行的落地服务</h3>
+          <p data-i18n="products.supportText">我们根据门店面积、菜单结构、设备和支付方案整理配置，而不是把账号交给商家后就不再跟进。</p>
+        </div>
+        <ol>
+          <li><span>01</span><strong data-i18n="products.support1">需求与选型</strong></li>
+          <li><span>02</span><strong data-i18n="products.support2">菜单与语言配置</strong></li>
+          <li><span>03</span><strong data-i18n="products.support3">设备和支付联调</strong></li>
+          <li><span>04</span><strong data-i18n="products.support4">培训与售后支持</strong></li>
+        </ol>
+      </div>
+      <p class="fine-print product-services__note" data-i18n="products.note">具体功能、支付能力和服务范围以门店方案与实际开通情况为准。</p>
+    </section>
+
+    <section class="features section" id="features" aria-labelledby="features-title">
+      <div class="section-heading section-heading--features">
+        <div>
+          <p class="kicker" data-i18n="features.eyebrow">一套系统，连接整家店</p>
+          <h2 id="features-title" data-i18n="features.title">8 个高频经营环节，不用来回切系统</h2>
+        </div>
+        <p class="section-heading__intro" data-i18n="features.desc">围绕餐厅真正每天会做的事情设计，让员工少学一点，让老板看得更清楚。</p>
+        <span class="feature-count" aria-hidden="true">8</span>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature feature--large feature--lime">
+          <div class="feature-topline">
+            <span class="feature-icon">
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 5h11M9.5 3v2c0 6-2.7 10.8-6 13M6 11c1.2 3 3.6 5.4 7 6.7M16 28l4.7-12h1.1L26 28M18 23h7"></path></svg>
+            </span>
+            <span class="chips">中 · EN · VI · 한국 · 日本 · ไทย</span>
+          </div>
+          <h3 data-i18n="features.f1Title">多语言</h3>
+          <p data-i18n="features.f1Text">支持中、英、越、韩、日、泰等多语自由切换。</p>
+        </article>
+        <article class="feature feature--sky">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><rect x="8" y="3" width="16" height="26" rx="3"></rect><path d="M12 8h8M12 13h8M12 18h4"></path><circle cx="21" cy="23" r="1"></circle></svg>
+          </span>
+          <h3 data-i18n="features.f2Title">高效点单</h3>
+          <p data-i18n="features.f2Text">客人扫码点，服务员手机点，下单方式更灵活。</p>
+        </article>
+        <article class="feature feature--paper">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M7 10h18l-2 16H9L7 10Z"></path><path d="M11 10c.4-3.5 2-5 5-5s4.6 1.5 5 5M12 17h8M16 13v8"></path></svg>
+          </span>
+          <h3 data-i18n="features.f3Title">自营外卖</h3>
+          <p data-i18n="features.f3Text">把公域流量转化为自己的客户，降低获客成本。</p>
+        </article>
+        <article class="feature feature--mint">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M8 4h13l4 4v20H8zM21 4v5h4M12 13h8M12 18h8M12 23h5"></path></svg>
+          </span>
+          <h3 data-i18n="features.f4Title">自主开票</h3>
+          <p data-i18n="features.f4Text">开票流程更合规、更便捷，让财务工作更省心。</p>
+        </article>
+        <article class="feature feature--coral">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="19" rx="4"></rect><path d="M3 13h26M8 22h5"></path><circle cx="24" cy="20" r="2"></circle></svg>
+          </span>
+          <h3 data-i18n="features.f5Title">线上支付</h3>
+          <p data-i18n="features.f5Text">支持越南主流支付平台，适配本地消费习惯。</p>
+        </article>
+        <article class="feature feature--paper">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 9h24v18H4zM8 9V5h16v4M8 15h16M12 20h3"></path></svg>
+          </span>
+          <h3 data-i18n="features.f6Title">会员储值</h3>
+          <p data-i18n="features.f6Text">锁定到店客户，提升现金流与复购收入。</p>
+        </article>
+        <article class="feature feature--sky">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="12" cy="12" r="5"></circle><path d="M4 27c0-5 3.2-8 8-8s8 3 8 8M21 9a4 4 0 0 1 0 7M21 20c4 0 7 2.3 7 7"></path></svg>
+          </span>
+          <h3 data-i18n="features.f7Title">私域会员</h3>
+          <p data-i18n="features.f7Text">围绕会员做精准营销，提高复购频率。</p>
+        </article>
+        <article class="feature feature--paper">
+          <span class="feature-icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 13h6l13-6v18l-13-6H5zM11 19l2.5 7M25 11c2.2 1 2.2 9 0 10"></path></svg>
+          </span>
+          <h3 data-i18n="features.f8Title">市场营销</h3>
+          <p data-i18n="features.f8Text">精准获客，用老客带动新客，持续扩大生意。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="experience-inner">
+        <div class="experience-copy">
+          <p class="kicker" data-i18n="experience.eyebrow">顾客看到的第一张菜单</p>
+          <h2 id="experience-title" data-i18n="experience.title">把菜单，变成顾客的第一份好印象</h2>
+          <p class="experience-intro" data-i18n="experience.desc">扫桌边二维码，顾客就能用自己的语言看菜名、图片、价格和口味细节。</p>
+          <ul class="experience-list">
+            <li><span>01</span><p data-i18n="experience.bullet1">六种语言一键切换，适配国际顾客与本地食客。</p></li>
+            <li><span>02</span><p data-i18n="experience.bullet2">图片、配料、口味与价格放在同一屏，减少重复询问。</p></li>
+            <li><span>03</span><p data-i18n="experience.bullet3">下单信息直接进入经营流程，减少手写与二次录入。</p></li>
+          </ul>
+        </div>
+        <div class="phone-stage">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone">
+            <div class="phone-speaker" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <div class="dish-card">
+                <div class="dish-header">
+                  <span class="dish-back" aria-hidden="true">‹</span>
+                  <span data-i18n="experience.dishLabel">今日推荐</span>
+                  <span class="dish-flag" aria-hidden="true">VN</span>
+                </div>
+                <img src="assets/images/menu-hero.webp" alt="淮南牛肉汤" width="1600" height="1223" loading="lazy">
+                <div class="dish-copy">
+                  <h3 data-i18n="experience.dishName">淮南牛肉汤</h3>
+                  <p data-i18n="experience.dishDesc">源自中国淮南的传统牛肉汤，慢火熬制牛骨汤底，搭配粉丝、豆芽、香菜与辣椒，醇厚暖胃。</p>
+                  <div class="dish-bottom" aria-hidden="true"><strong>85,000₫</strong><span>+</span></div>
+                </div>
+              </div>
+              <video class="demo-video" preload="metadata" poster="assets/images/menu-demo-poster.jpg" playsinline data-demo-video>
+                <source src="assets/video/mxipos-menu-demo.mp4" type="video/mp4">
+              </video>
+              <button class="video-cover" type="button" data-video-cover>
+                <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 9 6-9 6z"></path></svg></span>
+                <span data-i18n="experience.watchDemo">播放 54 秒操作演示</span>
+              </button>
+            </div>
+          </div>
+          <div class="phone-sticker" aria-hidden="true">6<br><span>LANG</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hardware section" id="hardware" aria-labelledby="hardware-title">
+      <div class="hardware-heading">
+        <div>
+          <p class="kicker" data-i18n="hardware.eyebrow">软硬件一体，开箱就能用</p>
+          <h2 id="hardware-title" data-i18n="hardware.title">设备不用东拼西凑，一套就能开始营业</h2>
+          <p class="section-heading__intro" data-i18n="hardware.desc">从按门店规模自由组合到完整套装，减少兼容和售后协调的麻烦。</p>
+        </div>
+        <div class="bundle-ticket">
+          <span data-i18n="hardware.packageLabel">MXiPOS 收银套装</span>
+          <strong data-i18n="hardware.packagePrice">11,900,000₫ 起</strong>
+          <p data-i18n="hardware.packageNote">含软件，具体设备配置可按门店需求调整。</p>
+        </div>
+      </div>
+
+      <nav class="hardware-catalog" aria-label="设备快捷入口" data-i18n-aria="hardware.catalogLabel" data-hardware-catalog>
+        <span class="hardware-catalog__label" data-i18n="hardware.catalogLabel">设备快捷入口</span>
+        <div class="hardware-catalog__links">
+          <a href="#device-single-pos" data-product-link="device-single-pos" data-i18n="hardware.singleTitle">单屏收银机</a>
+          <a href="#device-dual-pos" data-product-link="device-dual-pos" data-i18n="hardware.dualTitle">双屏收银机</a>
+          <a href="#device-receipt-printer" data-product-link="device-receipt-printer" data-i18n="hardware.printerTitle">票据打印机</a>
+          <a href="#device-label-printer" data-product-link="device-label-printer" data-i18n="hardware.labelTitle">标签打印机</a>
+          <a href="#device-cash-drawer-4" data-product-link="device-cash-drawer-4" data-i18n="hardware.drawer4Title">四格钱箱</a>
+          <a href="#device-cash-drawer-10" data-product-link="device-cash-drawer-10" data-i18n="hardware.drawer10Title">十格钱箱</a>
+        </div>
+      </nav>
+
+      <div class="hardware-gallery">
+        <article class="product product--pos product--wide" id="device-single-pos" data-product-card="device-single-pos">
+          <div class="product-image">
+            <img src="assets/images/pos-single-main.webp" alt="单屏收银机" width="1600" height="1600" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-tag">POS</span>
+            <h3 data-i18n="hardware.singleTitle">单屏收银机</h3>
+            <p data-i18n="hardware.singleSpec">15.6 英寸 · 安卓系统 · 4+64</p>
+            <a class="product-cta" href="contact.html" data-route="contact" data-product="single-pos">
+              <span data-i18n="hardware.ask">咨询此设备</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+        <article class="product product--single" id="device-dual-pos" data-product-card="device-dual-pos">
+          <div class="product-image">
+            <img src="assets/images/pos-dual-main.webp" alt="双屏收银机" width="1600" height="1600" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-tag">POS</span>
+            <h3 data-i18n="hardware.dualTitle">双屏收银机</h3>
+            <p data-i18n="hardware.dualSpec">15.6 + 15.6 英寸 · 安卓系统 · 4+64</p>
+            <a class="product-cta" href="contact.html" data-route="contact" data-product="dual-pos">
+              <span data-i18n="hardware.ask">咨询此设备</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+        <article class="product product--printer" id="device-receipt-printer" data-product-card="device-receipt-printer">
+          <div class="product-image">
+            <img src="assets/images/label-printer.webp" alt="票据打印机" width="1600" height="1600" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="hardware.printerTitle">票据打印机</h3>
+            <p data-i18n="hardware.printerSpec">80mm · USB + LAN</p>
+            <a class="product-cta" href="contact.html" data-route="contact" data-product="receipt-printer">
+              <span data-i18n="hardware.ask">咨询此设备</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+        <article class="product product--label" id="device-label-printer" data-product-card="device-label-printer">
+          <div class="product-image">
+            <img src="assets/images/receipt-printer.webp" alt="标签打印机" width="1600" height="1600" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="hardware.labelTitle">标签打印机</h3>
+            <p data-i18n="hardware.labelSpec">54mm · USB</p>
+            <a class="product-cta" href="contact.html" data-route="contact" data-product="label-printer">
+              <span data-i18n="hardware.ask">咨询此设备</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+        <article class="product product--drawer" id="device-cash-drawer-4" data-product-card="device-cash-drawer-4">
+          <div class="product-image">
+            <img src="assets/images/drawer-4.webp" alt="四格钱箱" width="1600" height="1600" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="hardware.drawer4Title">四格钱箱</h3>
+            <p data-i18n="hardware.drawer4Spec">四格结构 · 带钥匙锁</p>
+            <a class="product-cta" href="contact.html" data-route="contact" data-product="cash-drawer-4">
+              <span data-i18n="hardware.ask">咨询此设备</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+        <article class="product product--drawer product--drawer-ten" id="device-cash-drawer-10" data-product-card="device-cash-drawer-10">
+          <div class="product-image">
+            <img src="assets/images/drawer-10.webp" alt="十格钱箱" width="1600" height="1600" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="hardware.drawer10Title">十格钱箱</h3>
+            <p data-i18n="hardware.drawer10Spec">十格分仓 · 大容量</p>
+            <a class="product-cta" href="contact.html" data-route="contact" data-product="cash-drawer-10">
+              <span data-i18n="hardware.ask">咨询此设备</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+      <p class="fine-print" data-i18n="hardware.note">产品外观与规格如有更新，以实际交付版本为准。</p>
+    </section>
+
+    <section class="solutions section" id="solutions" aria-labelledby="solutions-title">
+      <div class="section-heading section-heading--split">
+        <div>
+          <p class="kicker" data-i18n="solutions.eyebrow">解决方案</p>
+          <h2 id="solutions-title" data-i18n="solutions.title">不同门店，不该套用同一套配置</h2>
+        </div>
+        <p class="section-heading__intro" data-i18n="solutions.desc">先看门店类型和经营难点，再决定需要哪些软件模块、硬件和上线服务。以下方案可作为越南餐饮门店的选型起点。</p>
+      </div>
+
+      <div class="solution-grid">
+        <article class="solution-card solution-card--restaurant">
+          <div class="solution-card__top">
+            <span data-i18n="solutions.s1Tag">全服务餐厅</span>
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M7 4v24M4 4v7a3 3 0 0 0 6 0V4M20 4v24M16 4h4v10h-4zM25 4v24"></path></svg>
+          </div>
+          <h3 data-i18n="solutions.s1Title">中餐、亚洲餐厅与面馆</h3>
+          <p data-i18n="solutions.s1Text">适合桌台服务多、菜品复杂、国际顾客比例较高的门店。</p>
+          <ul>
+            <li data-i18n="solutions.s1b1">桌台、并台、转台与拆单</li>
+            <li data-i18n="solutions.s1b2">六语菜单与扫码点单</li>
+            <li data-i18n="solutions.s1b3">后厨分单、KDS 与加菜同步</li>
+          </ul>
+          <a href="contact.html" data-route="contact" data-i18n="solutions.ask">聊聊这个方案</a>
+        </article>
+
+        <article class="solution-card solution-card--cafe">
+          <div class="solution-card__top">
+            <span data-i18n="solutions.s2Tag">高频出杯</span>
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M6 12h17v9a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6zM23 14h2a4 4 0 0 1 0 8h-2M9 3v5M15 3v5M21 3v5"></path></svg>
+          </div>
+          <h3 data-i18n="solutions.s2Title">咖啡、茶饮与烘焙</h3>
+          <p data-i18n="solutions.s2Text">适合高峰出单快、配方和加料组合多、重视会员复购的门店。</p>
+          <ul>
+            <li data-i18n="solutions.s2b1">快速点单与自提叫号</li>
+            <li data-i18n="solutions.s2b2">配方、BOM 与加料管理</li>
+            <li data-i18n="solutions.s2b3">会员、储值与优惠券</li>
+          </ul>
+          <a href="contact.html" data-route="contact" data-i18n="solutions.ask">聊聊这个方案</a>
+        </article>
+
+        <article class="solution-card solution-card--fast">
+          <div class="solution-card__top">
+            <span data-i18n="solutions.s3Tag">高峰运营</span>
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 12h22v15H5zM8 12V8a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3v4M17 8a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3v4M5 17h22M11 20h3M19 20h3"></path></svg>
+          </div>
+          <h3 data-i18n="solutions.s3Title">火锅、烧烤与快餐</h3>
+          <p data-i18n="solutions.s3Text">适合高峰排队、加菜频繁、套餐组合和档口协作较多的门店。</p>
+          <ul>
+            <li data-i18n="solutions.s3b1">排队取号与叫号提醒</li>
+            <li data-i18n="solutions.s3b2">套餐、加菜与计时收费</li>
+            <li data-i18n="solutions.s3b3">多档口 KDS 协作出餐</li>
+          </ul>
+          <a href="contact.html" data-route="contact" data-i18n="solutions.ask">聊聊这个方案</a>
+        </article>
+
+        <article class="solution-card solution-card--chain">
+          <div class="solution-card__top">
+            <span data-i18n="solutions.s4Tag">多门店管理</span>
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 27V13l6-4 6 4v14M16 27V9l6-4 6 4v18M2 27h28M8 17h4M8 21h4M20 13h4M20 17h4M20 21h4"></path></svg>
+          </div>
+          <h3 data-i18n="solutions.s4Title">连锁品牌与多门店</h3>
+          <p data-i18n="solutions.s4Text">适合需要统一菜单、权限、库存和经营数据，同时保留门店执行灵活度的品牌。</p>
+          <ul>
+            <li data-i18n="solutions.s4b1">总部菜单与门店权限</li>
+            <li data-i18n="solutions.s4b2">多门店营收与商品表现</li>
+            <li data-i18n="solutions.s4b3">库存、采购与跨店管理</li>
+          </ul>
+          <a href="contact.html" data-route="contact" data-i18n="solutions.ask">聊聊这个方案</a>
+        </article>
+      </div>
+
+      <div class="solution-packages">
+        <div class="solution-packages__head">
+          <div>
+            <p class="kicker" data-i18n="solutions.packageKicker">常见选型路径</p>
+            <h3 data-i18n="solutions.packageTitle">先选经营目标，再配软件和硬件</h3>
+          </div>
+          <p data-i18n="solutions.packageDesc">下面只是常见起点，最终配置以门店流程、菜单复杂度和支付需求为准。</p>
+        </div>
+        <div class="package-grid">
+          <article>
+            <span class="package-label" data-i18n="solutions.p1Label">单店起步</span>
+            <h4 data-i18n="solutions.p1Title">先把点单和收银跑顺</h4>
+            <p data-i18n="solutions.p1Text">适合刚上线系统、希望快速替换手工流程的小型门店。</p>
+            <ul>
+              <li data-i18n="solutions.p1b1">单屏 POS + 票据打印机 + 钱箱</li>
+              <li data-i18n="solutions.p1b2">扫码点单与六语菜单</li>
+            </ul>
+            <a href="contact.html" data-route="contact" data-i18n="solutions.p1Cta">获取单店配置建议</a>
+          </article>
+          <article class="package-grid__featured">
+            <span class="package-label" data-i18n="solutions.p2Label">全服务餐厅</span>
+            <h4 data-i18n="solutions.p2Title">让前厅和后厨同步运转</h4>
+            <p data-i18n="solutions.p2Text">适合桌台服务、菜品复杂、对出餐准确率要求高的餐厅。</p>
+            <ul>
+              <li data-i18n="solutions.p2b1">双屏 POS + 平板/手机点单</li>
+              <li data-i18n="solutions.p2b2">KDS + 六语菜单 + 会员</li>
+            </ul>
+            <a href="contact.html" data-route="contact" data-i18n="solutions.p2Cta">预约完整餐厅演示</a>
+          </article>
+          <article>
+            <span class="package-label" data-i18n="solutions.p3Label">连锁增长</span>
+            <h4 data-i18n="solutions.p3Title">把每一家店的数据管起来</h4>
+            <p data-i18n="solutions.p3Text">适合已经有多家门店，或正在准备复制的餐饮品牌。</p>
+            <ul>
+              <li data-i18n="solutions.p3b1">多门店菜单、库存与权限</li>
+              <li data-i18n="solutions.p3b2">MxiBoss + KDS + 统一报表</li>
+            </ul>
+            <a href="contact.html" data-route="contact" data-i18n="solutions.p3Cta">咨询连锁部署方案</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta" aria-labelledby="closing-title">
+      <div class="closing-cta__inner">
+        <div>
+          <p class="kicker" data-i18n="cta.eyebrow">下一步，我们来聊聊你的门店</p>
+          <h2 id="closing-title" data-i18n="cta.title">想让下一桌出餐再快一点？</h2>
+          <p data-i18n="cta.desc">告诉我们门店类型和现在遇到的问题，我们会据此整理适合的演示与设备组合。</p>
+        </div>
+        <a class="button button--dark" href="contact.html" data-route="contact" data-i18n="cta.button">联系 MXiPOS</a>
+      </div>
+      <div class="closing-shape closing-shape--one" aria-hidden="true"></div>
+      <div class="closing-shape closing-shape--two" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="index.html">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-word">MXiPOS</span>
+        </a>
+        <p data-i18n="footer.tagline">让餐厅经营更清楚、更轻松。</p>
+        <p class="footer-legal">CÔNG TY TNHH CÔNG NGHỆ MXIPOS VIỆT NAM</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h3 data-i18n="footer.navigation">页面导航</h3>
+          <a href="index.html" data-i18n="nav.home">首页</a>
+          <a href="index.html#products" data-i18n="nav.products">产品与服务</a>
+          <a href="index.html#solutions" data-i18n="nav.solutions">解决方案</a>
+          <a href="downloads.html" data-route="downloads" data-i18n="nav.downloads">软件下载</a>
+          <a href="guide.html" data-route="guide" data-i18n="nav.guide">操作说明</a>
+          <a href="contact.html" data-route="contact" data-i18n="footer.contact">商务咨询</a>
+        </div>
+        <div class="footer-contact">
+          <h3 data-i18n="footer.company">公司信息</h3>
+          <p><span data-i18n="footer.addressLabel">公司地址</span><br>Toà A1, Sunshine Sky City, Số 23 Phú Thuận, Phường Tân Mỹ, Quận 7, TP. Hồ Chí Minh, Việt Nam</p>
+          <p><span data-i18n="footer.emailLabel">电子邮箱</span><br><a href="mailto:mxipos6868@gmail.com">mxipos6868@gmail.com</a></p>
+          <p><span data-i18n="footer.phoneLabel">Zalo 官方客服</span><br><a href="https://zalo.me/84392016006" target="_blank" rel="noopener">+84 039 201 6006</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> MXiPOS</span>
+      <span data-i18n="footer.rights">版权所有</span>
+    </div>
+  </footer>
+
+  <div class="promo-modal" id="promoModal" aria-hidden="true" data-promo-modal>
+    <div class="promo-backdrop" data-promo-close></div>
+    <section class="promo-dialog" role="dialog" aria-modal="true" aria-labelledby="promo-title" tabindex="-1" data-promo-dialog>
+      <button class="promo-close" type="button" aria-label="关闭" data-promo-close data-i18n-aria="common.close">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"></path></svg>
+      </button>
+      <div class="promo-visual">
+        <span class="promo-burst" aria-hidden="true">MXiPOS</span>
+        <img src="assets/images/pos-single-main.webp" alt="MXiPOS 单屏收银机" width="1600" height="1600">
+        <div class="promo-device-shadow" aria-hidden="true"></div>
+      </div>
+      <div class="promo-content">
+        <div class="promo-topline">
+          <p class="kicker" data-i18n="promo.eyebrow">开业到日常经营</p>
+          <div class="promo-languages" aria-label="Language">
+            <button type="button" data-modal-lang="zh">中文</button>
+            <button type="button" data-modal-lang="en">EN</button>
+            <button type="button" data-modal-lang="vi">VI</button>
+            <button type="button" data-modal-lang="ko">KO</button>
+            <button type="button" data-modal-lang="ja">JA</button>
+            <button type="button" data-modal-lang="th">TH</button>
+          </div>
+        </div>
+        <p class="promo-package" data-i18n="promo.package">MXiPOS 全球收银套装</p>
+        <h2 id="promo-title" data-i18n="promo.title">一套设备，把生意先运转起来</h2>
+        <p class="promo-description" data-i18n="promo.desc">从点单、收银到打印出单，MXiPOS 把餐厅每天最常用的环节一次配齐。</p>
+        <div class="promo-price">
+          <span data-i18n="promo.priceLabel">套装参考价</span>
+          <strong data-i18n="promo.price">11,900,000₫ 起</strong>
+        </div>
+        <ul class="promo-includes">
+          <li data-i18n="promo.includes1">收银软件授权</li>
+          <li data-i18n="promo.includes2">收银机</li>
+          <li data-i18n="promo.includes3">票据打印机</li>
+          <li data-i18n="promo.includes4">钱箱</li>
+        </ul>
+        <div class="promo-actions">
+          <a class="button button--primary" href="contact.html" data-route="contact" data-i18n="promo.cta">获取专属报价</a>
+          <button class="button button--text" type="button" data-promo-close data-i18n="promo.secondary">先看看网站</button>
+        </div>
+        <p class="promo-note" data-i18n="promo.note">实际配置与价格以门店需求及最终报价为准。</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
