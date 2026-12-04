@@ -2751,17 +2751,6 @@ html[lang="th"] body {
   font-size: 0.7rem;
 }
 
-.footer-social-bar {
-  display: flex;
-  width: min(100%, var(--container));
-  margin: 0 auto;
-  padding: 20px 0 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
 .footer-social-label {
   color: rgba(255, 255, 255, 0.52);
   font-size: 0.7rem;
@@ -3508,11 +3497,11 @@ html[lang="th"] body {
   border-top: 0;
 }
 
-body[data-page="contact"] .footer-inner {
+.footer-inner {
   align-items: stretch;
 }
 
-body[data-page="contact"] .footer-brand {
+.footer-brand {
   display: flex;
   align-items: flex-start;
   flex-direction: column;
@@ -5317,12 +5306,6 @@ body[data-page="contact"] .footer-brand {
     margin-top: 24px;
     padding-top: 20px;
     border-top: 1px solid rgba(255, 255, 255, 0.12);
-  }
-
-  .footer-social-bar {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 12px;
   }
 
   .footer-socials {
