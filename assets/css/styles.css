@@ -3190,9 +3190,9 @@ html[lang="th"] body {
   display: grid;
   width: min(100%, 1120px);
   margin: 0 auto;
-  grid-template-columns: minmax(0, 1.18fr) minmax(340px, 0.82fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .contact-form-panel,
@@ -3203,13 +3203,17 @@ html[lang="th"] body {
 }
 
 .contact-form-panel {
+  display: flex;
   background: var(--white);
   box-shadow: var(--shadow-sm);
+  flex-direction: column;
 }
 
 .contact-card-panel {
   position: sticky;
   top: 106px;
+  display: flex;
+  flex-direction: column;
   background: var(--mint);
 }
 
@@ -3246,6 +3250,8 @@ html[lang="th"] body {
 
 .contact-form {
   display: grid;
+  flex: 1;
+  grid-template-rows: auto auto minmax(150px, 1fr) auto auto;
   gap: 20px;
 }
 
@@ -3298,6 +3304,16 @@ html[lang="th"] body {
   resize: vertical;
 }
 
+.contact-form > label:has(textarea) {
+  display: flex;
+  min-height: 150px;
+  flex-direction: column;
+}
+
+.contact-form > label:has(textarea) textarea {
+  height: 100%;
+}
+
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
   color: #82929c;
@@ -3336,12 +3352,17 @@ html[lang="th"] body {
 .contact-methods {
   display: grid;
   margin-bottom: 26px;
-  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.contact-method:first-child {
+  grid-column: 1 / -1;
 }
 
 .contact-method {
   display: flex;
-  padding: 17px;
+  padding: 15px;
   border: 1px solid rgba(24, 51, 75, 0.14);
   border-radius: 16px;
   gap: 13px;
@@ -3428,7 +3449,7 @@ html[lang="th"] body {
   padding: 16px;
   border: 1px solid rgba(24, 51, 75, 0.14);
   border-radius: 18px;
-  grid-template-columns: minmax(0, 1fr) 150px;
+  grid-template-columns: minmax(0, 1fr) 142px;
   gap: 16px;
   align-items: center;
   background: rgba(255, 255, 255, 0.58);
@@ -3465,12 +3486,50 @@ html[lang="th"] body {
 }
 
 .contact-wechat > img {
-  width: 150px;
+  width: 142px;
   height: auto;
   border: 6px solid var(--white);
   border-radius: 14px;
   background: var(--white);
   box-shadow: 0 8px 20px rgba(24, 51, 75, 0.1);
+}
+
+.contact-meta-grid {
+  display: grid;
+  padding-top: 21px;
+  border-top: 1px solid rgba(24, 51, 75, 0.17);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-meta-grid .contact-address,
+.contact-meta-grid .contact-visit {
+  padding-top: 0;
+  border-top: 0;
+}
+
+body[data-page="contact"] .footer-inner {
+  align-items: stretch;
+}
+
+body[data-page="contact"] .footer-brand {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.footer-social-cluster {
+  display: flex;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 28px;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.footer-socials--embedded {
+  justify-content: flex-start;
 }
 
 .contact-address {
@@ -5254,6 +5313,12 @@ html[lang="th"] body {
     grid-template-columns: 1fr;
   }
 
+  .footer-social-cluster {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
   .footer-social-bar {
     align-items: flex-start;
     flex-direction: column;
@@ -5374,6 +5439,20 @@ html[lang="th"] body {
 
   .contact-wechat > img {
     width: 118px;
+  }
+
+  .contact-methods,
+  .contact-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-meta-grid {
+    gap: 18px;
+  }
+
+  .contact-meta-grid .contact-visit {
+    padding-top: 18px;
+    border-top: 1px solid rgba(24, 51, 75, 0.17);
   }
 
   .form-row {
