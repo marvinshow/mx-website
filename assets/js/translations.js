@@ -2374,4 +2374,42 @@ window.MXIPOS_TRANSLATIONS = {
   Object.assign(t.ko.downloads, { requestPackage: "설치 파일 문의" });
   Object.assign(t.ja.downloads, { requestPackage: "インストーラーを問い合わせ" });
   Object.assign(t.th.downloads, { requestPackage: "ติดต่อรับไฟล์ติดตั้ง" });
+
+  Object.assign(t.zh.contact, {
+    phoneLabel: "联系电话",
+    wechatLabel: "微信",
+    wechatHint: "扫描二维码，添加 Luke-薛 为好友"
+  });
+  Object.assign(t.en.contact, {
+    phoneLabel: "Direct phone",
+    wechatLabel: "WeChat",
+    wechatHint: "Scan the QR code to add Luke-薛 on WeChat"
+  });
+  Object.assign(t.vi.contact, {
+    phoneLabel: "Điện thoại",
+    wechatLabel: "WeChat",
+    wechatHint: "Quét mã QR để kết bạn với Luke-薛 trên WeChat"
+  });
+  Object.assign(t.ko.contact, {
+    phoneLabel: "대표 전화",
+    wechatLabel: "WeChat",
+    wechatHint: "QR 코드를 스캔하여 WeChat에서 Luke-薛을 추가하세요"
+  });
+  Object.assign(t.ja.contact, {
+    phoneLabel: "電話番号",
+    wechatLabel: "WeChat",
+    wechatHint: "QRコードを読み取り、WeChatでLuke-薛を追加してください"
+  });
+  Object.assign(t.th.contact, {
+    phoneLabel: "โทรศัพท์",
+    wechatLabel: "WeChat",
+    wechatHint: "สแกน QR เพื่อเพิ่ม Luke-薛 ใน WeChat"
+  });
+
+  Object.assign(t.zh.footer, { follow: "关注 MXiPOS" });
+  Object.assign(t.en.footer, { follow: "Follow MXiPOS" });
+  Object.assign(t.vi.footer, { follow: "Theo dõi MXiPOS" });
+  Object.assign(t.ko.footer, { follow: "MXiPOS 팔로우" });
+  Object.assign(t.ja.footer, { follow: "MXiPOSをフォロー" });
+  Object.assign(t.th.footer, { follow: "ติดตาม MXiPOS" });
 })();

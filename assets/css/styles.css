@@ -2751,6 +2751,83 @@ html[lang="th"] body {
   font-size: 0.7rem;
 }
 
+.footer-social-bar {
+  display: flex;
+  width: min(100%, var(--container));
+  margin: 0 auto;
+  padding: 20px 0 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.footer-social-label {
+  color: rgba(255, 255, 255, 0.52);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.footer-socials a {
+  display: inline-flex;
+  min-height: 42px;
+  padding: 6px 11px 6px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 11px;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.7rem;
+  font-weight: 600;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.footer-socials a:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.social-mark {
+  display: grid;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  place-items: center;
+  color: var(--white);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.social-mark svg {
+  width: 17px;
+  fill: currentColor;
+}
+
+.social-mark--facebook {
+  background: #1877f2;
+}
+
+.social-mark--tiktok {
+  background: #101010;
+}
+
+.social-mark--xhs {
+  background: #ff2442;
+  font-family: var(--font-body);
+}
+
 /* Promo dialog */
 
 .promo-modal {
@@ -3288,6 +3365,14 @@ html[lang="th"] body {
   background: var(--sky);
 }
 
+.contact-method__icon--mint {
+  background: var(--mint);
+}
+
+.contact-method__icon--wechat {
+  background: #07c160;
+}
+
 .contact-method__icon svg {
   width: 22px;
   fill: none;
@@ -3295,6 +3380,11 @@ html[lang="th"] body {
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.7;
+}
+
+.contact-method__icon--wechat svg {
+  fill: none;
+  stroke: var(--white);
 }
 
 .contact-method div {
@@ -3330,6 +3420,57 @@ html[lang="th"] body {
 
 .copy-button.is-copied {
   color: #117654;
+}
+
+.contact-wechat {
+  display: grid;
+  margin: 0 0 26px;
+  padding: 16px;
+  border: 1px solid rgba(24, 51, 75, 0.14);
+  border-radius: 18px;
+  grid-template-columns: minmax(0, 1fr) 150px;
+  gap: 16px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.contact-wechat__copy {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.contact-wechat__copy > div {
+  margin-top: 12px;
+}
+
+.contact-wechat__copy span:not(.contact-method__icon) {
+  display: block;
+  color: var(--muted);
+  font-size: 0.65rem;
+}
+
+.contact-wechat__copy strong {
+  display: block;
+  margin: 1px 0 5px;
+  font-size: 0.9rem;
+}
+
+.contact-wechat__copy p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.contact-wechat > img {
+  width: 150px;
+  height: auto;
+  border: 6px solid var(--white);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 8px 20px rgba(24, 51, 75, 0.1);
 }
 
 .contact-address {
@@ -5113,6 +5254,16 @@ html[lang="th"] body {
     grid-template-columns: 1fr;
   }
 
+  .footer-social-bar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-socials {
+    justify-content: flex-start;
+  }
+
   .footer-bottom {
     align-items: flex-start;
     flex-direction: column;
@@ -5213,6 +5364,16 @@ html[lang="th"] body {
   .contact-card-panel {
     padding: 24px 20px;
     border-radius: 22px;
+  }
+
+  .contact-wechat {
+    grid-template-columns: minmax(0, 1fr) 118px;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .contact-wechat > img {
+    width: 118px;
   }
 
   .form-row {
